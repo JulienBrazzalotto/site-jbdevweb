@@ -38,8 +38,8 @@ window.I18N_EN = {
   "meta./creation-site-internet-auch/.title": "Website creation Auch | showcase from €1,500",
   "meta./creation-site-internet-auch/.description": "Website creation in Auch: showcase €1,500–€4,000, Shopify, local SEO Gers. Julien Brazzalotto (jbdevweb). Quote within 48h.",
 
-  "meta./creation-logiciel-auch/.title": "Custom software Auch | Shopify apps & business tools",
-  "meta./creation-logiciel-auch/.description": "Custom software in Auch: Shopify apps, business tools and automations. Julien Brazzalotto (jbdevweb), Gers. Quote within 48h.",
+  "meta./creation-logiciel-auch/.title": "Custom software in Auch | Shopify apps & free quote",
+  "meta./creation-logiciel-auch/.description": "Who to contact for custom software in Auch? Published Shopify apps, business tools, automations. Free quote within 48h — jbdevweb.",
 
   /* ── Custom software Auch ── */
   "creation_logiciel.hero.title": "Custom <span>software</span> in Auch: Shopify apps &amp; business tools",
@@ -209,11 +209,11 @@ window.I18N_EN = {
   "meta./blog/stock-transfert-pro-shopify/.title": "Stock Transfert Pro: Shopify multi-location app (2026)",
   "meta./blog/stock-transfert-pro-shopify/.description": "Stock Transfert Pro: multi-location transfers, purchase orders, weighted COGS, stocktakes and POS receiving. From $12/month, 14-day trial.",
 
-  "meta./blog/tarif-site-shopify-2026/.title": "Shopify pricing France 2026: Basic €33/month (official)",
-  "meta./blog/tarif-site-shopify-2026/.description": "Shopify pricing France 2026 table: Starter €5, Basic €33, Grow €88, Advanced €384/month. Aligned with shopify.com + fees and freelance budgets.",
+  "meta./blog/tarif-site-shopify-2026/.title": "How much does Shopify cost in 2026? France pricing (Basic €33)",
+  "meta./blog/tarif-site-shopify-2026/.description": "Shopify pricing France 2026: Basic €33, Grow €88, Advanced €384/month + fees and freelance budget. Official table to estimate the real cost.",
 
-  "meta./blog/comparatif-shopify-wix-prestashop-2026/.title": "Shopify, Wix or Prestashop 2026: merchant comparison",
-  "meta./blog/comparatif-shopify-wix-prestashop-2026/.description": "Shopify, Wix or Prestashop: selection criteria, 3-year cost, POS and inventory, SEO and maintenance. Field insights from a freelance e-commerce developer for every merchant.",
+  "meta./blog/comparatif-shopify-wix-prestashop-2026/.title": "Wix vs Shopify 2026: clear comparison (+ Prestashop)",
+  "meta./blog/comparatif-shopify-wix-prestashop-2026/.description": "Wix vs Shopify in 2026: 3-year cost, POS, inventory, SEO. Table + field verdict. Prestashop included for merchants.",
 
   "meta./blog/magasin-physique-boutique-en-ligne/.title": "Brick-and-mortar store online on Shopify: 2026 guide",
   "meta./blog/magasin-physique-boutique-en-ligne/.description": "Brick-and-mortar store online on Shopify: unified inventory, POS, click &amp; collect. 2026 guide for retailers with a physical store. Julien Brazzalotto.",
@@ -281,7 +281,7 @@ window.I18N_EN = {
   /* ── Contact ── */
   "contact.hero.title": "Contact &amp; free quote",
   "contact.hero.text": "<strong>Shopify</strong> store, showcase site or redesign? Describe your project: personalized response within <strong>24 to 48 hours</strong>, no commitment.",
-  "contact.hero.local": "Project in <strong>Auch</strong> or the Gers? See first: <a href=\"/creation-site-internet-auch/\">website creation in Auch</a> or <a href=\"/creation-logiciel-auch/\">custom software / apps in Auch</a>.",
+  "contact.hero.local": "Project in <strong>Auch</strong> or the Gers? See the dedicated pages first: <a href=\"/creation-site-internet-auch/\">website offer (Auch)</a> or <a href=\"/creation-logiciel-auch/\">Shopify apps and business tools</a> — then the form below.",
 
   "contact.define.title": "How do I get a free quote from jbdevweb?",
   "contact.define.text": "Fill in the form below or email <a href=\"mailto:contact@jbdevweb.fr\">contact@jbdevweb.fr</a>. <strong>Julien Brazzalotto</strong> (jbdevweb) replies within <strong>24 to 48 business hours</strong> with a proposal for your Shopify, showcase or redesign project.",
@@ -314,6 +314,7 @@ window.I18N_EN = {
   "contact.form.placeholder.message": "Tell me about your project",
   "contact.form.option.shopify": "Shopify project",
   "contact.form.option.vitrine": "Showcase site",
+  "contact.form.option.app": "App or business tool",
   "contact.form.option.other": "Other",
   "contact.form.submit": "Send my request",
   "contact.form.success": "Thank you, your request has been sent to Julien!",
@@ -736,7 +737,7 @@ window.I18N_EN = {
   "blog.ps.hero.cta_app": "Install Price Scheduler on Shopify",
   "blog.ps.hero.cta_contact": "Discuss your Shopify project",
 
-  "blog.ps.intro": "<strong>Price Scheduler</strong> is a Shopify <strong>scheduling app</strong> for merchants who want to automate prices, sales, launches and theme changes without staying online at midnight.",
+  "blog.ps.intro": "<strong>Price Scheduler</strong> is a Shopify <strong>scheduling app</strong> (App Store listing <a href=\"https://apps.shopify.com/cadence-2\" rel=\"noopener noreferrer\">cadence-2</a>) for merchants who want to automate prices, sales, launches and theme changes without staying online at midnight. Updated October 2026: same pricing, all Shopify plans.",
   "blog.ps.stats.title": "Key figures (2026)",
   "blog.ps.stats.list": "<li><strong>Pricing</strong>: <strong>$10/month</strong> or <strong>$100/year</strong></li><li><strong>Free trial</strong>: <strong>14 days</strong></li><li><strong>Shopify plans</strong>: <strong>all</strong> (Basic to Plus)</li><li><strong>New</strong>: <strong>scheduled theme publishing</strong> with automatic restore</li><li><strong>Languages</strong>: FR, EN, ES, DE, IT</li>",
   "blog.ps.figure.aria": "Price Scheduler wizard in 4 steps: targets, actions, timing, rollback",
@@ -1014,7 +1015,7 @@ window.I18N_EN = {
   "blog.stp.s8.cta_blog": "Back to blog",
 
   /* ── Blog: Shopify pricing 2026 ── */
-  "blog.tarif.hero.title": "<span>Shopify</span> pricing France 2026: what a Shopify site really costs",
+  "blog.tarif.hero.title": "How much does <span>Shopify</span> cost in 2026? France pricing and real total",
   "blog.tarif.hero.text": "Subscription, Shopify Payments fees, theme, apps, freelance services: here's a transparent overview to estimate the real cost of a Shopify site in France in 2026.",
   "blog.tarif.hero.text2": "Without marketing promises.",
   "blog.tarif.hero.cta": "Request a quote",
@@ -1112,7 +1113,7 @@ window.I18N_EN = {
   "blog.tarif.s11.cta": "Back to blog",
 
   /* ── Blog: Shopify vs Wix vs Prestashop ── */
-  "blog.comparatif.hero.title": "Shopify, Wix or Prestashop: which platform in <span>2026</span>?",
+  "blog.comparatif.hero.title": "Wix vs Shopify (and Prestashop): which platform in <span>2026</span>?",
   "blog.comparatif.hero.text": "Whether you're downtown, in a retail park or online only, the question keeps coming back: what should you build your store on?",
   "blog.comparatif.hero.text2": "Field-oriented comparison (time, inventory, real cost, maintenance) to decide without empty marketing.",
   "blog.comparatif.hero.cta": "Discuss your context",
