@@ -111,7 +111,7 @@ window.I18N_EN = {
 
   "creation_auch.price.title": "How much does a showcase website cost in Auch?",
   "creation_auch.price.answer": "At <strong>jbdevweb</strong>, a professional <strong>showcase website</strong> in Auch typically costs <strong>€1,500 to €4,000</strong> (2026 services), depending on page count, design and content provided.",
-  "creation_auch.price.shopify": "A <strong>Shopify store</strong> often ranges from <strong>€2,500 to €8,000</strong> in services, excluding the platform subscription (Basic from <strong>€33/month</strong>: see <a href=\"/blog/tarif-site-shopify-2026/\">Shopify pricing France 2026</a>).",
+  "creation_auch.price.shopify": "A <strong>Shopify store</strong> often ranges from <strong>€2,500 to €8,000</strong> in services, excluding the platform subscription (Basic from <strong>€35/month</strong>: see <a href=\"/blog/tarif-site-shopify-2026/\">Shopify pricing France 2026</a>).",
   "creation_auch.price.note": "These ranges exclude all-in offers of a few hundred euros with no clear scope: here the perimeter, basic SEO and a single point of contact are included in the written quote.",
 
   "creation_auch.stats.title": "Indicative 2026 ranges (Auch / Gers)",
@@ -209,8 +209,11 @@ window.I18N_EN = {
   "meta./blog/stock-transfert-pro-shopify/.title": "Stock Transfert Pro: Shopify multi-location app (2026)",
   "meta./blog/stock-transfert-pro-shopify/.description": "Stock Transfert Pro: multi-location transfers, purchase orders, weighted COGS, stocktakes and POS receiving. From $12/month, 14-day trial.",
 
-  "meta./blog/tarif-site-shopify-2026/.title": "How much does Shopify cost in 2026? France pricing (Basic €33)",
-  "meta./blog/tarif-site-shopify-2026/.description": "Shopify pricing France 2026: Basic €33, Grow €88, Advanced €384/month + fees and freelance budget. Official table to estimate the real cost.",
+  "meta./blog/tarif-site-shopify-2026/.title": "How much does Shopify cost in 2026? France pricing (Basic €35)",
+  "meta./blog/tarif-site-shopify-2026/.description": "Shopify pricing France 2026: Basic €35, Grow €94, Advanced €357/month + fees and freelance budget. Official table to estimate the real cost.",
+
+  "meta./blog/quel-forfait-shopify-choisir/.title": "Which Shopify plan to choose? Cost simulator 2026",
+  "meta./blog/quel-forfait-shopify-choisir/.description": "Which Shopify plan to choose? Compare Basic, Grow, Advanced and Plus: upgrading can cost less. Simulator with Shopify Payments.",
 
   "meta./blog/comparatif-shopify-wix-prestashop-2026/.title": "Wix vs Shopify 2026: clear comparison (+ Prestashop)",
   "meta./blog/comparatif-shopify-wix-prestashop-2026/.description": "Wix vs Shopify in 2026: 3-year cost, POS, inventory, SEO. Table + field verdict. Prestashop included for merchants.",
@@ -236,7 +239,7 @@ window.I18N_EN = {
   "home.expertise": "My app <a href=\"https://apps.shopify.com/stock-transfert-pro\" rel=\"noopener noreferrer\">Stock Transfert Pro</a> is on the Shopify App Store (June 2026). See also <a href=\"/blog/price-scheduler-shopify/\">Price Scheduler</a>, the Shopify price and launch scheduling app.",
 
   "home.stats.title": "Indicative ranges for 2026",
-  "home.stats.list": "<li><strong>Custom showcase site</strong>: about <strong>€1,500 to €4,000</strong> (jbdevweb services, 2026)</li><li><strong>Shopify store</strong>: about <strong>€2,500 to €8,000</strong> in services (excl. subscription)</li><li><strong>Shopify subscription</strong>: from <strong>€33/month</strong> (Basic plan France, Shopify source)</li><li><strong>Average timeline</strong>: <strong>4 to 8 weeks</strong> depending on scope</li>",
+  "home.stats.list": "<li><strong>Custom showcase site</strong>: about <strong>€1,500 to €4,000</strong> (jbdevweb services, 2026)</li><li><strong>Shopify store</strong>: about <strong>€2,500 to €8,000</strong> in services (excl. subscription)</li><li><strong>Shopify subscription</strong>: from <strong>€35/month</strong> (Basic plan France, Shopify source)</li><li><strong>Average timeline</strong>: <strong>4 to 8 weeks</strong> depending on scope</li>",
   "home.stats.source": "Shopify plan details: <a href=\"/blog/tarif-site-shopify-2026/\">Shopify pricing France 2026</a>.",
 
   "home.section2.title": "Showcase site, online store or redesign: what most clients are looking for",
@@ -276,7 +279,7 @@ window.I18N_EN = {
   "home.faq.a2": "Yes: Shopify creation and optimization (Liquid themes, apps, conversion, SEO). See the <a href=\"/shopify/\">Shopify</a> page and the <a href=\"/blog/tarif-site-shopify-2026/\">2026 pricing guide</a>.",
 
   "home.blog.title": "On the blog: Shopify and retail guides",
-  "home.blog.list": "<li><a href=\"/blog/price-scheduler-shopify/\">Price Scheduler</a>, app Shopify on the App Store (price &amp; launch scheduling, from $10/month)</li><li><a href=\"/blog/stock-transfert-pro-shopify/\">Stock Transfert Pro</a>, app on the Shopify App Store</li><li><a href=\"/blog/tarif-site-shopify-2026/\">Shopify site pricing in 2026</a></li><li><a href=\"/blog/comparatif-shopify-wix-prestashop-2026/\">Shopify, Wix and Prestashop comparison</a></li><li><a href=\"/blog/magasin-physique-boutique-en-ligne/\">Brick-and-mortar store and online shop</a></li><li><a href=\"/blog/\">All blog articles</a></li>",
+  "home.blog.list": "<li><a href=\"/blog/quel-forfait-shopify-choisir/\">Which Shopify plan to choose</a>, cost simulator with Shopify Payments</li><li><a href=\"/blog/price-scheduler-shopify/\">Price Scheduler</a>, app Shopify on the App Store (price &amp; launch scheduling, from $10/month)</li><li><a href=\"/blog/stock-transfert-pro-shopify/\">Stock Transfert Pro</a>, app on the Shopify App Store</li><li><a href=\"/blog/tarif-site-shopify-2026/\">Shopify site pricing in 2026</a></li><li><a href=\"/blog/comparatif-shopify-wix-prestashop-2026/\">Shopify, Wix and Prestashop comparison</a></li><li><a href=\"/blog/magasin-physique-boutique-en-ligne/\">Brick-and-mortar store and online shop</a></li><li><a href=\"/blog/\">All blog articles</a></li>",
 
   /* ── Contact ── */
   "contact.hero.title": "Contact &amp; free quote",
@@ -326,7 +329,7 @@ window.I18N_EN = {
 
   "faq.intro": "<strong>Website designer in Auch</strong>: this FAQ answers questions about <strong>pricing</strong> for a showcase site, a <strong>Shopify</strong> store, <strong>redesign</strong> and <strong>SEO</strong>.",
   "faq.stats.title": "Indicative ranges for 2026",
-  "faq.stats.list": "<li><strong>Showcase site</strong>: <strong>€1,500 to €4,000</strong></li><li><strong>Shopify store</strong>: <strong>€2,500 to €8,000</strong> (services)</li><li><strong>Shopify subscription</strong>: from <strong>€33/month</strong> (Basic plan)</li><li><strong>Average showcase timeline</strong>: <strong>3 to 6 weeks</strong></li><li><strong>Contact response</strong>: within <strong>24 to 48 hours</strong></li>",
+  "faq.stats.list": "<li><strong>Showcase site</strong>: <strong>€1,500 to €4,000</strong></li><li><strong>Shopify store</strong>: <strong>€2,500 to €8,000</strong> (services)</li><li><strong>Shopify subscription</strong>: from <strong>€35/month</strong> (Basic plan)</li><li><strong>Average showcase timeline</strong>: <strong>3 to 6 weeks</strong></li><li><strong>Contact response</strong>: within <strong>24 to 48 hours</strong></li>",
   "faq.intro.expertise": "I am <strong>Julien Brazzalotto</strong>, freelance web developer in Auch. I published the <a href=\"https://apps.shopify.com/stock-transfert-pro\" rel=\"noopener noreferrer\">Stock Transfert Pro</a> app on the Shopify App Store.",
 
   "faq.section.pricing": "Pricing and site types",
@@ -410,11 +413,11 @@ window.I18N_EN = {
 
   "shopify.pricing.kicker": "Pricing guide",
   "shopify.pricing.title": "Shopify pricing 2026: read before your quote",
-  "shopify.pricing.stats": "In 2026, a Shopify subscription in France starts at <strong>€33/month</strong> (Basic plan).",
+  "shopify.pricing.stats": "In 2026, a Shopify subscription in France starts at <strong>€35/month</strong> (Basic plan).",
   "shopify.pricing.stats2": "Freelance work for a complete store typically ranges from <strong>€2,500 to €8,000</strong>, excluding subscription and apps.",
   "shopify.pricing.stats3": "My app <a href=\"https://apps.shopify.com/stock-transfert-pro\" rel=\"noopener noreferrer\">Stock Transfert Pro</a> has been on the Shopify App Store since June 2026. I also published <a href=\"/blog/price-scheduler-shopify/\">Price Scheduler</a>, an app to schedule prices, sales, launches and themes on every Shopify plan.",
-  "shopify.pricing.text": "Before launching your store, read the guide: <a href=\"/blog/tarif-site-shopify-2026/\"><strong>Shopify pricing France 2026</strong></a> (Basic €33, Grow €88, Advanced €384/month).",
-  "shopify.pricing.text2": "The guide also covers Shopify Payments fees and freelance ranges. For local support, see <a href=\"/creation-site-internet-auch/\">website creation in Auch</a>.",
+  "shopify.pricing.text": "Before launching your store, read the guide: <a href=\"/blog/tarif-site-shopify-2026/\"><strong>Shopify pricing France 2026</strong></a> (Basic €35, Grow €94, Advanced €357/month).",
+  "shopify.pricing.text2": "The guide also covers Shopify Payments fees and freelance ranges. To compare the real annual cost of each plan: <a href=\"/blog/quel-forfait-shopify-choisir/\"><strong>which Shopify plan simulator</strong></a>. For local support, see <a href=\"/creation-site-internet-auch/\">website creation in Auch</a>.",
 
   "shopify.process.title": "Steps in a Shopify project",
   "shopify.process.list": "<li><strong>Free call (30 min)</strong>: goals, catalog and budget.</li><li><strong>Written quote</strong>: fixed scope, average timeline of <strong>4 to 8 weeks</strong>.</li><li><strong>Theme and integration</strong>: Liquid design, apps, payment and shipping.</li><li><strong>SEO and performance</strong>: structure, speed, launch.</li><li><strong>Training</strong>: you run day-to-day operations independently.</li>",
@@ -494,7 +497,7 @@ window.I18N_EN = {
   "shopify.compare.outro.p3b": "The goal: <strong>lay clean, scalable foundations</strong>, then let you run your business. With Shopify, commerce is your job again, not software maintenance.",
 
   "shopify.blog.title": "On the blog",
-  "shopify.blog.list": "<li><a href=\"/blog/price-scheduler-shopify/\">Price Scheduler</a>, price &amp; launch scheduling app on the Shopify App Store</li><li><a href=\"/blog/stock-transfert-pro-shopify/\">Stock Transfert Pro</a>, multi-location app on the Shopify App Store</li><li><a href=\"/blog/tarif-site-shopify-2026/\">Shopify site pricing in 2026</a></li><li><a href=\"/blog/comparatif-shopify-wix-prestashop-2026/\">Shopify, Wix and Prestashop comparison</a></li><li><a href=\"/blog/magasin-physique-boutique-en-ligne/\">Going online with a brick-and-mortar store</a></li><li><a href=\"/blog/\">All blog articles</a></li>",
+  "shopify.blog.list": "<li><a href=\"/blog/quel-forfait-shopify-choisir/\">Which Shopify plan to choose</a>, cost simulator with Shopify Payments</li><li><a href=\"/blog/price-scheduler-shopify/\">Price Scheduler</a>, price &amp; launch scheduling app on the Shopify App Store</li><li><a href=\"/blog/stock-transfert-pro-shopify/\">Stock Transfert Pro</a>, multi-location app on the Shopify App Store</li><li><a href=\"/blog/tarif-site-shopify-2026/\">Shopify site pricing in 2026</a></li><li><a href=\"/blog/comparatif-shopify-wix-prestashop-2026/\">Shopify, Wix and Prestashop comparison</a></li><li><a href=\"/blog/magasin-physique-boutique-en-ligne/\">Going online with a brick-and-mortar store</a></li><li><a href=\"/blog/\">All blog articles</a></li>",
 
   "shopify.projects.title": "Shopify projects delivered",
   "shopify.projects.card1.title": "E-commerce store",
@@ -656,7 +659,7 @@ window.I18N_EN = {
 
   "blog.intro": "<strong>Freelance Shopify blog</strong>: <strong>guides</strong>, platform <strong>comparisons</strong> and <strong>retail</strong> insights for merchants. Recurring topics: 2026 budget, Shopify vs Wix, apps and brick-and-mortar retail.",
   "blog.stats.title": "Key blog figures",
-  "blog.stats.list": "<li><strong>Shopify Basic</strong>: from <strong>€33/month</strong> (2026)</li><li><strong>Stock Transfert Pro</strong>: from <strong>$12/month</strong></li><li><strong>5 articles</strong> published (April–June 2026)</li>",
+  "blog.stats.list": "<li><strong>Shopify Basic</strong>: from <strong>€35/month</strong> (2026)</li><li><strong>Stock Transfert Pro</strong>: from <strong>$12/month</strong></li><li><strong>6 articles</strong> published (2026)</li>",
 
   "blog.find.title": "What you'll find here",
   "blog.find.card1.title": "Concrete e-commerce features",
@@ -667,7 +670,7 @@ window.I18N_EN = {
   "blog.find.card3.text": "What works, what costs time, and how to reduce product risk.",
 
   "blog.guides.title": "Budget and platform guides",
-  "blog.guides.text": "For a <strong>realistic budget</strong>, start with <a href=\"/blog/tarif-site-shopify-2026/\">Shopify site pricing in 2026</a>. To choose your stack, read the <a href=\"/blog/comparatif-shopify-wix-prestashop-2026/\">Shopify, Wix and Prestashop comparison</a>.",
+  "blog.guides.text": "For a <strong>realistic budget</strong>, start with <a href=\"/blog/tarif-site-shopify-2026/\">Shopify site pricing in 2026</a>. To pick a plan, use the <a href=\"/blog/quel-forfait-shopify-choisir/\">Shopify plan simulator</a>. To choose your stack, read the <a href=\"/blog/comparatif-shopify-wix-prestashop-2026/\">Shopify, Wix and Prestashop comparison</a>.",
 
   "blog.recent.title": "Recent articles",
   "blog.table.caption": "Blog articles by theme (2026)",
@@ -676,6 +679,7 @@ window.I18N_EN = {
   "blog.table.th.date": "Date",
   "blog.table.row.ps.theme": "App",
   "blog.table.row.stp.theme": "App",
+  "blog.table.row.forfait.theme": "Budget",
   "blog.table.row.tarif.theme": "Budget",
   "blog.table.row.comparatif.theme": "Guide",
   "blog.table.row.magasin.theme": "Retail",
@@ -695,6 +699,13 @@ window.I18N_EN = {
   "blog.card.stp.title": "Stock Transfert Pro: the Shopify app for transfers between locations",
   "blog.card.stp.text": "On the Shopify App Store since 3 June 2026. Transfers, smart drafts, POS receiving, suppliers and purchase orders, forecasts and alerts. From $12/month, 14-day trial.",
   "blog.card.stp.link": "Read the article",
+
+  "blog.card.forfait.aria": "Read the which Shopify plan to choose article with cost simulator",
+  "blog.card.forfait.tag": "Budget",
+  "blog.card.forfait.date": "2 Nov 2026",
+  "blog.card.forfait.title": "Which Shopify plan to choose? Upgrading can cost less",
+  "blog.card.forfait.text": "Compare Basic, Grow, Advanced and Plus: a higher subscription can lower yearly cost thanks to lower fees.",
+  "blog.card.forfait.link": "Read the article",
 
   "blog.card.tarif.aria": "Read the Shopify site pricing in 2026 article",
   "blog.card.tarif.tag": "Budget",
@@ -721,7 +732,7 @@ window.I18N_EN = {
   "blog.faq.q1": "Who is this Shopify blog for?",
   "blog.faq.a1": "Retailers, brands and independents who want concrete answers on <strong>Shopify</strong>, e-commerce budget and <strong>retail</strong>.",
   "blog.faq.q2": "Which article should I read first?",
-  "blog.faq.a2": "<strong>Budget</strong>: <a href=\"/blog/tarif-site-shopify-2026/\">Shopify pricing 2026</a>. <strong>Platform</strong>: <a href=\"/blog/comparatif-shopify-wix-prestashop-2026/\">Shopify, Wix and Prestashop comparison</a>. <strong>Multi-store inventory</strong>: <a href=\"/blog/stock-transfert-pro-shopify/\">Stock Transfert Pro</a>.",
+  "blog.faq.a2": "<strong>Budget</strong>: <a href=\"/blog/tarif-site-shopify-2026/\">Shopify pricing 2026</a>. <strong>Which plan</strong>: <a href=\"/blog/quel-forfait-shopify-choisir/\">plan simulator</a>. <strong>Platform</strong>: <a href=\"/blog/comparatif-shopify-wix-prestashop-2026/\">Shopify, Wix and Prestashop comparison</a>. <strong>Multi-store inventory</strong>: <a href=\"/blog/stock-transfert-pro-shopify/\">Stock Transfert Pro</a>.",
 
   "blog.sources.title": "Sources and documentation",
   "blog.sources.list": "<li><a href=\"https://www.shopify.com/pricing\" rel=\"noopener noreferrer\">Shopify pricing (official)</a></li><li><a href=\"https://apps.shopify.com/stock-transfert-pro\" rel=\"noopener noreferrer\">Stock Transfert Pro on the App Store</a></li><li><a href=\"https://apps.shopify.com/cadence-2\" rel=\"noopener noreferrer\">Price Scheduler on the App Store</a></li><li><a href=\"https://help.shopify.com/\" rel=\"noopener noreferrer\">Shopify Help Center documentation</a></li>",
@@ -1020,13 +1031,13 @@ window.I18N_EN = {
   "blog.tarif.hero.text2": "Without marketing promises.",
   "blog.tarif.hero.cta": "Request a quote",
 
-  "blog.tarif.intro": "<strong>Shopify pricing in France in 2026</strong> ranges from <strong>€5/month</strong> (Starter) to <strong>€384/month</strong> (Advanced), with freelance ranges of <strong>€2,500 to €5,000</strong> for a basic site.",
+  "blog.tarif.intro": "<strong>Shopify pricing in France in 2026</strong> ranges from <strong>€5/month</strong> (Starter) to <strong>€357/month</strong> (Advanced), with freelance ranges of <strong>€2,500 to €5,000</strong> for a basic site.",
   "blog.tarif.stats.title": "Key figures (2026)",
-  "blog.tarif.stats.list": "<li><strong>Basic</strong>: <strong>€33/month</strong>, online store launch</li><li><strong>Grow</strong>: <strong>€88/month</strong>, growth and advanced reports</li><li><strong>Advanced</strong>: <strong>€384/month</strong>, high volume</li><li><strong>Freelance France</strong>: <strong>€2,500 to €12,000</strong> depending on scope</li>",
+  "blog.tarif.stats.list": "<li><strong>Basic</strong>: <strong>€35/month</strong>, online store launch</li><li><strong>Grow</strong>: <strong>€94/month</strong>, growth and advanced reports</li><li><strong>Advanced</strong>: <strong>€357/month</strong>, high volume</li><li><strong>Freelance France</strong>: <strong>€2,500 to €12,000</strong> depending on scope</li>",
 
   "blog.tarif.s1.kicker": "Quick overview",
   "blog.tarif.s1.title": "What is Shopify pricing in France in 2026?",
-  "blog.tarif.s1.answer": "<strong>Shopify pricing in France in 2026</strong> ranges from <strong>€5/month</strong> (Starter) to <strong>€384/month</strong> (Advanced), with Shopify Plus from <strong>€2,100/month</strong>. For a standard online store, the <strong>Basic plan at €33/month</strong> is often enough at launch (source: <a href=\"https://www.shopify.com/fr/tarifs\" rel=\"noopener noreferrer\">official Shopify pricing page</a>).",
+  "blog.tarif.s1.answer": "<strong>Shopify pricing in France in 2026</strong> ranges from <strong>€5/month</strong> (Starter) to <strong>€357/month</strong> (Advanced), with Shopify Plus from <strong>€2,060/month</strong>. For a standard online store, the <strong>Basic plan at €35/month</strong> is often enough at launch (source: <a href=\"https://www.shopify.com/fr/tarifs\" rel=\"noopener noreferrer\">official Shopify pricing page</a>).",
   "blog.tarif.s1.p1": "<strong>Shopify pricing France 2026</strong> (monthly billing, ~25% off annually), source: <a href=\"https://www.shopify.com/fr/tarifs\" rel=\"noopener noreferrer\">official Shopify pricing page</a>:",
   "blog.tarif.s1.p2": "<strong>Shopify Payments</strong> in France: ~1.0% + €0.25 on domestic / EEA cards, ~2.3% + €0.25 on international and Amex cards (see <a href=\"https://www.shopify.com/fr/tarifs\" rel=\"noopener noreferrer\">Shopify documentation</a>). <strong>Freelance Shopify rates</strong> in France: €2,500–5,000 for a basic scoped site, €5,000–12,000 for custom work, €15,000+ for complex projects.",
 
@@ -1042,10 +1053,10 @@ window.I18N_EN = {
   "blog.tarif.s3.title": "How much do Shopify subscriptions cost in 2026 (France, monthly)?",
   "blog.tarif.s3.p1": "Public rates observed in France at time of writing. <strong>Annual billing</strong> typically gives roughly <strong>25%</strong> off paid plans.",
   "blog.tarif.s3.li1": "<strong>Starter</strong>: €5/month, sell via social media or direct links, without a full online store.",
-  "blog.tarif.s3.li2": "<strong>Basic</strong>: €33/month, start a complete online store, usually enough for the first years.",
-  "blog.tarif.s3.li3": "<strong>Grow</strong> (formerly \"Shopify\"): €88/month, more staff accounts, lower transaction fees, advanced reports.",
-  "blog.tarif.s3.li4": "<strong>Advanced</strong>: €384/month, for high volume (custom reports, shipping cost calculation, etc.).",
-  "blog.tarif.s3.li5": "<strong>Plus</strong>: from €2,100/month, fast-growing brands, advanced B2B, multiple stores.",
+  "blog.tarif.s3.li2": "<strong>Basic</strong>: €35/month, start a complete online store, usually enough for the first years.",
+  "blog.tarif.s3.li3": "<strong>Grow</strong> (formerly \"Shopify\"): €94/month, more staff accounts, lower transaction fees, advanced reports.",
+  "blog.tarif.s3.li4": "<strong>Advanced</strong>: €357/month, for high volume (custom reports, shipping cost calculation, etc.).",
+  "blog.tarif.s3.li5": "<strong>Plus</strong>: from €2,060/month, fast-growing brands, advanced B2B, multiple stores.",
   "blog.tarif.s3.p2": "For 90% of merchants starting out, the choice is between <strong>Basic</strong> and <strong>Grow</strong>. You move to Advanced when volume justifies lower fees and extra reports. <strong>Official up-to-date rates</strong> are on Shopify's pricing page; cross-check this summary if several months have passed.",
 
   "blog.tarif.s4.title": "What are Shopify Payments fees in France?",
@@ -1091,9 +1102,9 @@ window.I18N_EN = {
 
   "blog.tarif.s10.title": "Frequently asked questions",
   "blog.tarif.s10.q0": "What are Shopify pricing plans in France in 2026?",
-  "blog.tarif.s10.a0": "<strong>Shopify pricing France 2026</strong>: Starter <strong>€5/month</strong>, Basic <strong>€33/month</strong>, Grow <strong>€88/month</strong>, Advanced <strong>€384/month</strong> (monthly billing). Table aligned with <a href=\"https://www.shopify.com/fr/tarifs\" rel=\"noopener noreferrer\">shopify.com/fr/tarifs</a>.",
+  "blog.tarif.s10.a0": "<strong>Shopify pricing France 2026</strong>: Starter <strong>€5/month</strong>, Basic <strong>€35/month</strong>, Grow <strong>€94/month</strong>, Advanced <strong>€357/month</strong> (monthly billing). Table aligned with <a href=\"https://www.shopify.com/fr/tarifs\" rel=\"noopener noreferrer\">shopify.com/fr/tarifs</a>.",
   "blog.tarif.s10.q1": "How much does a minimum Shopify site cost per month in 2026?",
-  "blog.tarif.s10.a1": "The <strong>Basic</strong> plan is <strong>€33/month</strong> with monthly billing, with roughly 25% off with annual commitment. Add domain name, possibly a paid theme, a few apps and payment fees.",
+  "blog.tarif.s10.a1": "The <strong>Basic</strong> plan is <strong>€35/month</strong> with monthly billing, with roughly 25% off with annual commitment. Add domain name, possibly a paid theme, a few apps and payment fees.",
   "blog.tarif.s10.q2": "What freelance budget for creating a Shopify store in 2026?",
   "blog.tarif.s10.a2": "For a serious project in France: <strong>€2,500 to €5,000</strong> for a basic scoped site, <strong>€5,000 to €12,000</strong> for custom or redesign, and beyond <strong>€15,000</strong> for very complex or highly customized projects.",
   "blog.tarif.s10.q3": "What are Shopify Payments fees in France?",
@@ -1103,6 +1114,7 @@ window.I18N_EN = {
 
   "blog.tarif.s11.title": "Read more",
   "blog.tarif.s11.p": "Before comparing quotes, the challenge is often choosing the right platform and scope:",
+  "blog.tarif.s11.li0": "<a href=\"/blog/quel-forfait-shopify-choisir/\">Which Shopify plan to choose?</a> — interactive cost simulator with Shopify Payments.",
   "blog.tarif.s11.li1": "<a href=\"/blog/comparatif-shopify-wix-prestashop-2026/\">Shopify, Wix or Prestashop in 2026</a>, choose well before committing budget.",
   "blog.tarif.s11.li2": "<a href=\"/blog/magasin-physique-boutique-en-ligne/\">Brick-and-mortar store: open an online shop without breaking everything</a>, if you have a point of sale.",
   "blog.tarif.s11.li3": "<a href=\"/blog/stock-transfert-pro-shopify/\">Stock Transfert Pro</a>, concrete example of a Shopify app for multi-location transfers.",
@@ -1112,6 +1124,71 @@ window.I18N_EN = {
   "blog.tarif.s11.p2": "To discuss your project, <a href=\"/contact/\">contact me</a>.",
   "blog.tarif.s11.cta": "Back to blog",
 
+  /* ── Blog: Quel forfait Shopify ── */
+  "blog.forfait.hero.title": "Which <span>Shopify</span> plan to choose?",
+  "blog.forfait.hero.text": "Compare Basic, Grow, Advanced and Plus: a higher monthly plan can lower your yearly cost thanks to lower fees.",
+  "blog.forfait.hero.cta": "Open the simulator",
+  "blog.forfait.intro": "<strong>Short answer:</strong> to <strong>choose a Shopify plan</strong>, compare <strong>total yearly cost</strong> (subscription + fees), not just the monthly price. Upgrading can <strong>lower the bill</strong> when volume justifies lower fees.",
+  "blog.forfait.answer.list": "<li><strong>Basic ≈ €35/month</strong> — launch, higher fees</li><li><strong>Grow ≈ €94/month</strong> — often the best growth compromise</li><li><strong>Advanced ≈ €357/month</strong> — high volume, lower transaction fees</li><li><strong>Plus ≈ €2,060/month</strong> — custom checkout, B2B, multi-store (negotiated)</li>",
+  "blog.forfait.intro2": "Amounts: Shopify public USD rates converted to EUR (~0.90 FX on 2 Nov 2026, monthly billing). Details: <a href=\"/blog/tarif-site-shopify-2026/\">Shopify pricing guide 2026</a>. The simulator below compares plan by plan with <strong>Shopify Payments</strong> always visible.",
+  "blog.forfait.stats.title": "Key figures (2026)",
+  "blog.forfait.stats.list": "<li><strong>Basic</strong>: <strong>≈ €35/month</strong> ($39) — higher SP fees</li><li><strong>Grow</strong>: <strong>≈ €94/month</strong> ($105) — growth sweet spot</li><li><strong>Advanced</strong>: <strong>≈ €357/month</strong> ($399) — high volume</li><li><strong>Plus</strong>: from <strong>≈ €2,060/month</strong> ($2,300) — negotiated rates</li>",
+  "blog.forfait.sim.note": "Indicative estimates. Subscriptions: USD→EUR (Basic $39 ≈ €35, Grow $105 ≈ €94, Advanced $399 ≈ €357, Plus from $2,300 ≈ €2,060/month, ~0.90 FX on 2 Nov 2026). Typical Shopify Payments FR: Basic ~1.5%, Grow ~1.3%, Advanced ~1.1%, Plus ~0.5% (Europe) + €0.25/tx; rest of world ~2.3% (Plus ~1.5%). Shopify 3rd-party PSP fees: ~2% / 1% / 0.6% / ~0.2%. Plus rates negotiated. Source: <a href=\"https://www.shopify.com/fr/tarifs\" rel=\"noopener noreferrer\">shopify.com/fr/tarifs</a>.",
+  "blog.forfait.sim.kicker": "Tool",
+  "blog.forfait.sim.title": "Shopify cost simulator",
+  "blog.forfait.sim.lead": "Enter your revenue and average order value. The table shows the <strong>annual total with Shopify Payments</strong> first, plan by plan. Subscription sources: <a href=\"/blog/tarif-site-shopify-2026/\">Shopify pricing guide 2026</a> and <a href=\"https://www.shopify.com/fr/tarifs\" rel=\"noopener noreferrer\">shopify.com/fr/tarifs</a>.",
+  "blog.forfait.sim.ca": "Annual revenue (€)",
+  "blog.forfait.sim.panier": "Average order value excl. tax (€)",
+  "blog.forfait.sim.domestic": "Share of Europe payments (%)",
+  "blog.forfait.sim.domestic_hint": "E.g. 90 = 90% Europe (France + EU), 10% rest of world. Europe payments have lower fees.",
+  "blog.forfait.sim.tx": "Estimated transactions / year",
+  "blog.forfait.sim.psp_toggle": "I use a third-party PSP (Stripe, Payplug…)",
+  "blog.forfait.sim.psp_fixed": "PSP fixed fee / transaction (€)",
+  "blog.forfait.sim.psp_pct": "PSP variable commission (%)",
+  "blog.forfait.sim.reco_sp_label": "Best cost with Shopify Payments",
+  "blog.forfait.sim.reco_psp_label": "Best cost with third-party PSP",
+  "blog.forfait.sim.caption": "Estimated annual cost by plan (Shopify Payments always visible)",
+  "blog.forfait.sim.th.poste": "Cost item",
+  "blog.forfait.sim.row.sub": "Annual subscription",
+  "blog.forfait.sim.row.sp": "Shopify Payments fees",
+  "blog.forfait.sim.row.total_sp": "Total with Shopify Payments",
+  "blog.forfait.sim.row.shopify_psp": "Shopify transaction fees (3rd-party PSP)",
+  "blog.forfait.sim.row.psp_cost": "Third-party PSP cost",
+  "blog.forfait.sim.row.total_psp": "Total with third-party PSP",
+  "blog.forfait.sim.badge": "Best",
+  "blog.forfait.s1.kicker": "Comparison",
+  "blog.forfait.s1.title": "Basic, Grow, Advanced or Plus: who is each for?",
+  "blog.forfait.s1.p1": "The <strong>Basic plan (€35/month)</strong> suits launch: full store, moderate volume. Higher Shopify Payments fees make it expensive as revenue rises.",
+  "blog.forfait.s1.p2": "<strong>Grow (€94/month)</strong> lowers fees and adds staff accounts / reports. Often the right compromise in growth phase.",
+  "blog.forfait.s1.p3": "<strong>Advanced (€357/month)</strong> pays off when volume justifies even lower transaction fees, plus advanced tools (reports, shipping calculations).",
+  "blog.forfait.s1.p4": "<strong>Shopify Plus</strong> (from ~€2,060/month) targets high-volume brands or advanced needs: custom checkout, B2B, multi-store. Fees are negotiated. For subscriptions / apps / freelance detail, see the <a href=\"/blog/tarif-site-shopify-2026/\">Shopify pricing France 2026 guide</a>.",
+  "blog.forfait.s2.kicker": "Payments",
+  "blog.forfait.s2.title": "Shopify Payments or third-party PSP?",
+  "blog.forfait.s2.p1": "With <strong>Shopify Payments</strong>, you pay the subscription + card fees (plan-based variable + €0.25 fixed). That is the simulator default, because it is the most common setup in France.",
+  "blog.forfait.s2.p2": "With a <strong>third-party PSP</strong>, Shopify adds transaction fees (~2% Basic, ~1% Grow, ~0.6% Advanced) <em>on top of</em> your provider fees. Enable the option in the simulator to compare both totals side by side.",
+  "blog.forfait.s2.p3": "In practice, a higher monthly plan can cost less over the year thanks to lower fees. That is exactly what the table recalculates on every input.",
+  "blog.forfait.faq.kicker": "FAQ",
+  "blog.forfait.faq.title": "Frequently asked questions",
+  "blog.forfait.faq.q1": "What is the difference between Basic, Grow and Advanced?",
+  "blog.forfait.faq.a1": "Same platform; monthly price, Shopify Payments fees and third-party PSP fees change. The simulator compares real annual cost.",
+  "blog.forfait.faq.q2": "Does the simulator include Shopify Payments?",
+  "blog.forfait.faq.a2": "Yes. The <strong>Total with Shopify Payments</strong> row is always shown. Third-party PSP mode is optional.",
+  "blog.forfait.faq.q3": "When does Shopify Plus become relevant?",
+  "blog.forfait.faq.a3": "When volume or needs (custom checkout, multi-store, B2B) exceed Advanced. Cost is only part of the decision.",
+  "blog.forfait.faq.q4": "Are the rates official?",
+  "blog.forfait.faq.a4": "Subscriptions aligned with our <a href=\"/blog/tarif-site-shopify-2026/\">2026 guide</a>. Fees: typical public rates. Check <a href=\"https://www.shopify.com/fr/tarifs\" rel=\"noopener noreferrer\">shopify.com/fr/tarifs</a>.",
+  "blog.forfait.faq.q5": "Should I use a third-party PSP instead of Shopify Payments?",
+  "blog.forfait.faq.a5": "In France, Shopify Payments is often simpler and cheaper. A third-party PSP mainly makes sense with a negotiated contract or specific constraints.",
+  "blog.forfait.faq.q6": "Can you roll back after Shopify Plus?",
+  "blog.forfait.faq.a6": "Technically yes, but you lose custom checkout and Plus tools. In practice, the move is rarely reversible.",
+  "blog.forfait.next.kicker": "Next",
+  "blog.forfait.next.title": "Go further",
+  "blog.forfait.next.li1": "<a href=\"/blog/tarif-site-shopify-2026/\">Shopify site pricing in 2026</a> — subscriptions, apps, freelance ranges.",
+  "blog.forfait.next.li2": "<a href=\"/blog/comparatif-shopify-wix-prestashop-2026/\">Shopify, Wix or Prestashop</a> — choose the platform before the plan.",
+  "blog.forfait.next.li3": "<a href=\"/shopify/\">Freelance Shopify support in Auch</a> — creation and optimization.",
+  "blog.forfait.next.li4": "<a href=\"/contact/\">Contact</a> — quote or review of your current plan.",
+  "blog.forfait.next.cta": "Discuss your plan",
+
   /* ── Blog: Shopify vs Wix vs Prestashop ── */
   "blog.comparatif.hero.title": "Wix vs Shopify (and Prestashop): which platform in <span>2026</span>?",
   "blog.comparatif.hero.text": "Whether you're downtown, in a retail park or online only, the question keeps coming back: what should you build your store on?",
@@ -1120,7 +1197,7 @@ window.I18N_EN = {
 
   "blog.comparatif.intro": "To choose between <strong>Shopify, Wix and Prestashop in 2026</strong>, four criteria often decide on their own: available time, target volume, need for <strong>unified inventory / POS</strong>, and who helps when you're stuck.",
   "blog.comparatif.stats.title": "Key figures (2026)",
-  "blog.comparatif.stats.list": "<li><strong>Shopify Basic</strong>: <strong>€33/month</strong>, e-commerce launch</li><li><strong>Wix Business</strong>: fast start, limited POS</li><li><strong>Prestashop</strong>: open source, high technical maintenance</li><li><strong>Shopify POS</strong>: native unified store + site inventory</li>",
+  "blog.comparatif.stats.list": "<li><strong>Shopify Basic</strong>: <strong>€35/month</strong>, e-commerce launch</li><li><strong>Wix Business</strong>: fast start, limited POS</li><li><strong>Prestashop</strong>: open source, high technical maintenance</li><li><strong>Shopify POS</strong>: native unified store + site inventory</li>",
 
   "blog.comparatif.s1.kicker": "Before the logos",
   "blog.comparatif.s1.title": "The four criteria that really matter",
@@ -1163,7 +1240,7 @@ window.I18N_EN = {
   "blog.comparatif.table.row5.label": "Entry cost",
   "blog.comparatif.table.row5.wix": "Low",
   "blog.comparatif.table.row5.ps": "Variable (hosting + modules)",
-  "blog.comparatif.table.row5.shopify": "Monthly subscription (~€33)",
+  "blog.comparatif.table.row5.shopify": "Monthly subscription (~€35)",
 
   "blog.comparatif.s5.kicker": "Budget",
   "blog.comparatif.s5.title": "Real price over three years (ballpark)",
@@ -1191,6 +1268,7 @@ window.I18N_EN = {
 
   "blog.comparatif.s9.title": "Read more",
   "blog.comparatif.s9.p": "Going online is as much about <strong>inventory</strong> and <strong>click &amp; collect</strong> as CMS choice. Complementary articles:",
+  "blog.comparatif.s9.li0": "<a href=\"/blog/quel-forfait-shopify-choisir/\">Which Shopify plan to choose?</a> — Basic / Grow / Advanced / Plus simulator.",
   "blog.comparatif.s9.li1": "<a href=\"/blog/tarif-site-shopify-2026/\">Shopify site pricing in 2026</a>, subscription, fees and freelance ranges.",
   "blog.comparatif.s9.li2": "<a href=\"/blog/magasin-physique-boutique-en-ligne/\">Brick-and-mortar store: open an online shop without breaking everything</a>, aligned point of sale and e-commerce.",
   "blog.comparatif.s9.li3": "<a href=\"/blog/stock-transfert-pro-shopify/\">Stock Transfert Pro</a>, for inventory transfers and purchase orders across locations.",
