@@ -1,0 +1,71 @@
+# ============================================================================
+# scope.yml — PERIMETRE D'AUDIT AUTORISE
+# ----------------------------------------------------------------------------
+# Les agents de securite ne testent QUE ce qui est declare et "authorized: true"
+# ici. Toute cible absente de ce fichier est consideree HORS PERIMETRE.
+# N'audite que des applications qui T'APPARTIENNENT ou pour lesquelles tu as une
+# autorisation ecrite. Voir policies/authorization.md et policies/test-safety.md.
+# ============================================================================
+
+project: "jbdevweb"
+
+# --- Environnements web/API autorises -------------------------------------
+# Mets authorized: true UNIQUEMENT pour un environnement que tu possedes.
+# Commence par local/staging ; ne mets jamais la prod sans permissions.production_testing: true.
+environments:
+  - name: local
+    base_url: "http://localhost:3000"
+    authorized: true
+  - name: staging
+    base_url: "https://staging.exemple.test"
+    authorized: false
+  # - name: production
+  #   base_url: "https://exemple.com"
+  #   authorized: false        # ne jamais passer a true sans accord ecrit
+
+# --- Cible mobile (optionnelle) -------------------------------------------
+# L'agent mobile reste DORMANT tant que build_path est vide.
+mobile:
+  android_package: ""           # ex: com.danceit.app
+  ios_bundle: ""                # ex: com.danceit.app
+  build_path: ""                # chemin local vers l'APK/IPA (vide = module desactive)
+
+# --- Ce que les agents ont le droit de faire ------------------------------
+permissions:
+  passive_recon: true           # lecture, cartographie, inventaire deps
+  static_analysis: true         # Semgrep, gitleaks, audit deps
+  active_testing: false         # requetes offensives (passe a true quand pret)
+  exploit_validation: true      # reproduction non destructive par le validateur
+  destructive_testing: false    # INTERDIT par defaut — ne pas activer
+  production_testing: false     # INTERDIT par defaut — accord ecrit requis
+
+# --- Garde-fous ------------------------------------------------------------
+limits:
+  max_parallel_scans: 2
+  max_requests_per_second: 3
+  stop_on_service_instability: true
+
+# --- Outils ----------------------------------------------------------------
+tools:
+  strix_enabled: false          # moteur Strix OFF par defaut (cle LLM + Docker requis)
+
+# ============================================================================
+# EXEMPLES (a copier/adapter selon le repo) :
+#
+# DanceIt (backend web/API Supabase) :
+#   project: "danceit"
+#   environments:
+#     - { name: staging, base_url: "https://<ref>.supabase.co", authorized: true }
+#   mobile: { android_package: "com.danceit.app", ios_bundle: "com.danceit.app", build_path: "" }
+#
+# Cadence / Stock Transfer Pro (app Shopify + backend) :
+#   project: "stock-transfer-pro"
+#   environments:
+#     - { name: staging, base_url: "https://<app>.onrender.com", authorized: true }
+#
+# Petrone (theme Shopify — surface = fichiers du theme) :
+#   project: "petrone"
+#   environments:
+#     - { name: preview, base_url: "https://<store>.myshopify.com", authorized: false }
+#   permissions: { active_testing: false }   # audit = SAST du theme
+# ============================================================================
