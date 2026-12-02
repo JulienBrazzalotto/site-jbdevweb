@@ -1,0 +1,7 @@
+# Sorties de scan : regenerables et potentiellement sensibles (details de
+# vulnerabilites, chemins, donnees). On garde la structure, pas le contenu.
+findings/*
+reports/*
+scans/*
+evidence/*
+!**/.gitkeep
