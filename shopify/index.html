@@ -14,7 +14,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:url" content="https://jbdevweb.fr/shopify/">
@@ -142,6 +142,7 @@
 </div>
 
 <nav>
+  <a class="nav-brand" href="/" data-i18n-attr="aria-label" data-i18n="nav.brand" aria-label="jbdevweb, retour à l'accueil">jbdevweb<span aria-hidden="true">_</span></a>
   <button id="theme-toggle" data-i18n-attr="aria-label" data-i18n="nav.theme_toggle" aria-label="Changer le thème">
     <span class="icon sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
     <span class="icon moon theme-toggle-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="16" height="16"><defs><radialGradient id="theme-toggle-sun-core" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFFDE7"/><stop offset="60%" stop-color="#FFE082"/><stop offset="100%" stop-color="#FFB300"/></radialGradient><linearGradient id="theme-toggle-sun-ray" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFE082" stop-opacity="0.85"/><stop offset="100%" stop-color="#FFB300" stop-opacity="0.55"/></linearGradient><filter id="theme-toggle-sun-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g transform="translate(32 32)"><g fill="url(#theme-toggle-sun-ray)"><path d="M0 -13 C3 -18.5 3.2 -24.5 0 -29 C-3.2 -24.5 -3 -18.5 0 -13" transform="rotate(0)"/><path d="M0 -13 C3 -18.5 3.2 -24.5 0 -29 C-3.2 -24.5 -3 -18.5 0 -13" transform="rotate(45)"/><path d="M0 -13 C3 -18.5 3.2 -24.5 0 -29 C-3.2 -24.5 -3 -18.5 0 -13" transform="rotate(90)"/><path d="M0 -13 C3 -18.5 3.2 -24.5 0 -29 C-3.2 -24.5 -3 -18.5 0 -13" transform="rotate(135)"/><path d="M0 -13 C3 -18.5 3.2 -24.5 0 -29 C-3.2 -24.5 -3 -18.5 0 -13" transform="rotate(180)"/><path d="M0 -13 C3 -18.5 3.2 -24.5 0 -29 C-3.2 -24.5 -3 -18.5 0 -13" transform="rotate(225)"/><path d="M0 -13 C3 -18.5 3.2 -24.5 0 -29 C-3.2 -24.5 -3 -18.5 0 -13" transform="rotate(270)"/><path d="M0 -13 C3 -18.5 3.2 -24.5 0 -29 C-3.2 -24.5 -3 -18.5 0 -13" transform="rotate(315)"/></g><circle cx="0" cy="0" r="8.5" fill="url(#theme-toggle-sun-core)" filter="url(#theme-toggle-sun-glow)"/></g></svg></span>
@@ -166,11 +167,6 @@
 </div>
 
 <header>
-  <div class="hero-bg">
-    <div class="hero-blob" style="top:10%;left:20%"></div>
-    <div class="hero-blob"></div>
-    <div class="hero-blob"></div>
-  </div>
   <div class="hero-text">
     <h1 data-i18n="shopify.hero.title" data-i18n-html id="hero-title">Expert Shopify freelance à <span>Auch</span> : boutique en ligne &amp; e-commerce</h1>
     <p data-i18n="shopify.hero.text" data-i18n-html>
@@ -403,8 +399,26 @@
         data-i18n="shopify.projects.card1.alt"
         alt="Boutique Shopify Pétrone Paris, projet e-commerce">
       <div class="project-info">
-        <h3 data-i18n="shopify.projects.card1.title">Boutique e-commerce</h3>
+        <h3 data-i18n="shopify.projects.card1.title">Pétrone Paris, boutique e-commerce</h3>
         <p data-i18n="shopify.projects.card1.text" data-i18n-html>Accompagnement Shopify sur la durée&nbsp;: optimisation continue de la performance, de l'UX et du taux de conversion.</p>
+      </div>
+    </div>
+    <div class="project">
+      <img
+        src="/assets/images/les-authentiques-800.webp"
+        srcset="/assets/images/les-authentiques-800.webp 800w, /assets/images/les-authentiques-1600.webp 1600w"
+        sizes="(max-width: 768px) 100vw, 600px"
+        width="1600"
+        height="900"
+        loading="lazy"
+        decoding="async"
+        data-i18n-attr="alt"
+        data-i18n="home.work.lesauth.alt"
+        alt="Site Shopify Les Authentiques, gîtes de caractère en Tarn-et-Garonne">
+      <div class="project-info">
+        <h3 data-i18n="shopify.projects.card2.title">Les Authentiques, gîtes en Tarn-et-Garonne</h3>
+        <p data-i18n="shopify.projects.card2.text" data-i18n-html>Site Shopify sur mesure à partir de maquettes Figma&nbsp;: trois gîtes en pierre à Montricoux et Saint-Antonin-Noble-Val, réservation en ligne et référencement local.</p>
+        <a class="work-link" href="https://gites-les-authentiques.fr/" rel="noopener" data-i18n="home.work.lesauth.link">Voir le site</a>
       </div>
     </div>
   </div>
