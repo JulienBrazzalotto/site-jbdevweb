@@ -169,7 +169,7 @@
       return;
     }
     const script = document.createElement('script');
-    script.src = I18N_BASE + 'i18n-en.js?v=20261217b';
+    script.src = I18N_BASE + 'i18n-en.js?v=20261217c';
     script.onload = callback;
     script.onerror = () => {
       console.warn('[i18n] Impossible de charger i18n-en.js depuis', script.src);

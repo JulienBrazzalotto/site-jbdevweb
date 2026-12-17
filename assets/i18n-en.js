@@ -39,11 +39,11 @@ window.I18N_EN = {
   "meta./contact/.title": "Contact & free quote | jbdevweb",
   "meta./contact/.description": "Contact jbdevweb: describe your project (Shopify, showcase site, redesign). Free quote, reply within 48 business hours.",
 
-  "meta./creation-site-internet-auch/.title": "Website creation Auch | showcase from €1,500",
-  "meta./creation-site-internet-auch/.description": "Website creation in Auch: showcase €1,500–€4,000, Shopify, local SEO Gers. Julien Brazzalotto (jbdevweb). Quote within 48h.",
+  "meta./creation-site-internet-auch/.title": "Website creation Auch and Gers | showcase from €1,500",
+  "meta./creation-site-internet-auch/.description": "Freelance web developer in the Gers: showcase website from €1,500, Shopify store, local SEO. One point of contact, live in 3 to 6 weeks.",
 
-  "meta./creation-logiciel-auch/.title": "Custom software in Auch | Shopify apps & free quote",
-  "meta./creation-logiciel-auch/.description": "Who to contact for custom software in Auch? Published Shopify apps, business tools, automations. Free quote within 48h — jbdevweb.",
+  "meta./creation-logiciel-auch/.title": "Custom software development in Auch | business tools",
+  "meta./creation-logiciel-auch/.description": "Business tool, automation or custom app in Auch (Gers). Developer of 2 apps published on the Shopify App Store. Free written quote within 48h.",
 
   /* ── Custom software Auch ── */
   "creation_logiciel.hero.title": "Custom <span>software</span> in Auch: Shopify apps &amp; business tools",
