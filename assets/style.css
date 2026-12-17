@@ -1182,17 +1182,63 @@ main section .blog-grid .blog-card h3 {
 
 /* ===================== COOKIE BANNER ===================== */
 #cookie-banner {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  gap: 10px;
+  gap: 0.75rem 1.5rem;
   width: 100%;
   max-width: 100%;
-  min-height: 50px;
   box-sizing: border-box;
-  left: 0;
-  right: 0;
+  padding: 1rem 8vw;
+  background: var(--bg-alt);
+  color: var(--text);
+  border-top: 1px solid var(--border-strong);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+#cookie-banner > span {
+  max-width: 620px;
+}
+
+.cookie-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Mêmes dimensions et même style pour Refuser et Accepter (CNIL) */
+.cookie-btn {
+  min-width: 7.5rem;
+  padding: 0.6rem 1.1rem;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color .15s ease;
+}
+
+.cookie-btn:hover {
+  border-color: var(--green);
+}
+
+.link-btn {
+  padding: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
 }
 
 footer #logo {

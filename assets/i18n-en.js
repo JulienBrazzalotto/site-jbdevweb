@@ -15,8 +15,11 @@ window.I18N_EN = {
   "nav.lang_switch": "Language",
 
   /* ── Common: cookies ── */
-  "cookie.message": "This site uses cookies to improve your experience.",
+  "cookie.message": "This site uses Google Analytics to measure its audience. These cookies are only set if you accept.",
   "cookie.accept": "Accept",
+  "cookie.refuse": "Decline",
+  "cookie.region": "Cookie choice",
+  "footer.cookies": "Manage cookies",
 
   /* ── Common: footer ── */
   "footer.logo": "Back to home – jbdevweb",
@@ -652,7 +655,7 @@ window.I18N_EN = {
 
   "mentions_legales.terms.title": "Terms of use",
   "mentions_legales.terms.p1": "The site www.jbdevweb.fr is offered in various web languages for better usability and pleasant graphics. We recommend using modern browsers (Chrome, Firefox, Safari…). Information is provided for guidance and may change without notice.",
-  "mentions_legales.terms.cookies": "<strong>Cookies:</strong> The site may ask you to accept cookies for statistics and display purposes. Some parts of the site do not work without acceptance.",
+  "mentions_legales.terms.cookies": "<strong>Cookies:</strong> only audience measurement cookies (Google Analytics) may be set, and only if you click “Accept”. The site works fully without them. Your choice is kept for 6 months and you can change it at any time with the “Manage cookies” link at the bottom of the page.",
   "mentions_legales.terms.links": "<strong>Hyperlinks:</strong> Julien Brazzalotto's site may contain links to other sites. Julien Brazzalotto is not responsible for these external sites. Any link to this site requires prior authorization.",
 
   "mentions_legales.services.title": "Services provided",

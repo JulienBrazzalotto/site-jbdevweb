@@ -19,7 +19,7 @@
   <meta name="twitter:title" content="jbdevweb | Freelance Shopify &amp; sites vitrines">
   <meta name="twitter:description" content="Développeur web à Auch : Shopify, e-commerce et sites vitrines sur mesure.">
   <meta name="twitter:image" content="https://jbdevweb.fr/assets/images/banniere-linkedin-jbdevweb-sans-espace.png">
-  <link rel="stylesheet" href="/assets/style.css?v=20261216">
+  <link rel="stylesheet" href="/assets/style.css?v=20261217">
   <meta name="google-site-verification" content="MnVIV9FcitbfVqeOFH9QD4CsZlQDlIZJulBPzabxADo" />
 
   <!-- Fonts -->
@@ -119,14 +119,17 @@
 }
 </script>
 
-  <script src="/assets/i18n.js?v=20261216" defer></script>
+  <script src="/assets/i18n.js?v=20261217" defer></script>
 </head>
 <body>
 
 <!-- Bandeau cookie -->
-<div id="cookie-banner" style="position:fixed;bottom:0;left:0;width:100%;background:#222;color:#fff;padding:15px;text-align:center;font-family:sans-serif;z-index:9999;">
-  <span data-i18n="cookie.message">Ce site utilise des cookies pour améliorer l'expérience.</span>
-  <button id="accept-cookies" style="margin-left:10px;padding:5px 10px;background:#fff;color:#000;border-radius: 5px;border:none;cursor:pointer;"><span data-i18n="cookie.accept">Accepter</span></button>
+<div id="cookie-banner" role="region" data-i18n-attr="aria-label" data-i18n="cookie.region" aria-label="Choix des cookies">
+  <span data-i18n="cookie.message">Ce site utilise Google Analytics pour mesurer son audience. Ces cookies ne sont déposés que si vous acceptez.</span>
+  <div class="cookie-actions">
+    <button type="button" id="refuse-cookies" class="cookie-btn"><span data-i18n="cookie.refuse">Refuser</span></button>
+    <button type="button" id="accept-cookies" class="cookie-btn"><span data-i18n="cookie.accept">Accepter</span></button>
+  </div>
 </div>
 
 <nav>
@@ -441,11 +444,11 @@
     </a> 
   </div>
   <div>
-    <span data-i18n="footer.copyright" data-i18n-html>© <span id="annee"></span> – Julien Brazzalotto, développeur web &amp; freelance Shopify à Auch (Gers)</span><br><a href="/mentions-legales/" data-i18n="footer.legal">Mentions légales</a>
+    <span data-i18n="footer.copyright" data-i18n-html>© <span id="annee"></span> – Julien Brazzalotto, développeur web &amp; freelance Shopify à Auch (Gers)</span><br><a href="/mentions-legales/" data-i18n="footer.legal">Mentions légales</a> · <button type="button" class="link-btn" data-cookie-settings><span data-i18n="footer.cookies">Gérer les cookies</span></button>
   </div>
 </footer>
 
-<script src="/assets/theme.js?v=20261216" defer></script>
+<script src="/assets/theme.js?v=20261217" defer></script>
 
 </body>
 </html>
